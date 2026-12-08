@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nattanon Faenphimai</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12343b;--teal:#1f6f78;--gold:#f2b544;--bg:#f3f7f7;--text:#33474c;--side:300px}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+h1,h2,h3,.name{font-family:Fraunces,Georgia,serif;color:var(--ink)}
+h2{font-size:2rem;margin-bottom:1.5rem}
+h3{font-size:1.2rem;margin-bottom:.4rem}
+a{color:var(--teal)}
+
+.sidebar{background:var(--ink);color:#d5e5e6;padding:2rem 1.75rem;text-align:center}
+.sidebar .name{color:#fff;font-size:1.8rem;margin:1rem 0 0}
+.avatar{width:136px;height:136px;border-radius:50%;object-fit:cover;border:4px solid var(--gold)}
+.role{color:var(--gold);font-weight:700}
+.info{text-align:left;font-size:.9rem;overflow-wrap:anywhere}
+.info li{display:flex;gap:.75rem;margin-bottom:.4rem}
+.sidebar a{color:#d5e5e6;text-decoration:none}
+.sidebar a:hover{color:var(--gold)}
+.social a{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#ffffff14;transition:.25s}
+.social a:hover{transform:translateY(-3px);background:#ffffff26}
+
+.btn{border-radius:2rem;font-weight:700;padding:.6rem 1.3rem}
+.btn-gold{--bs-btn-bg:var(--gold);--bs-btn-hover-bg:#ffca66;--bs-btn-active-bg:#ffca66;--bs-btn-color:var(--ink);--bs-btn-hover-color:var(--ink);--bs-btn-active-color:var(--ink)}
+.btn-teal{--bs-btn-bg:var(--teal);--bs-btn-hover-bg:var(--ink);--bs-btn-active-bg:var(--ink);--bs-btn-color:#fff;--bs-btn-hover-color:#fff;--bs-btn-active-color:#fff}
+
+.navbar{background:#fffffff2;box-shadow:0 4px 20px #12343b14}
+.navbar .nav-link{font-weight:500;font-size:.9rem;border-radius:2rem;padding:.4rem .7rem!important}
+.navbar .nav-link:hover{background:#1f6f7814}
+.navbar .nav-link.active{background:var(--ink);color:#fff}
+
+section{padding:3.5rem 0;scroll-margin-top:64px;border-bottom:1px solid #12343b14}
+#home{min-height:70vh;display:flex;align-items:center}
+#home h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.12;max-width:16ch}
+.lead{max-width:58ch}
+.box{background:#fff;border-radius:1.1rem;padding:1.5rem;height:100%;box-shadow:0 8px 28px #12343b12;transition:transform .25s,box-shadow .25s}
+.box:hover{transform:translateY(-4px);box-shadow:0 14px 34px #12343b22}
+.timeline{border-left:2px solid #1f6f7840;padding-left:1.5rem}
+.item{position:relative;margin-bottom:1.25rem}
+.item::before{content:"";position:absolute;left:-1.95rem;top:1.8rem;width:14px;height:14px;border-radius:50%;background:var(--gold);border:3px solid var(--bg)}
+.date{font-size:.85rem;font-weight:700;color:var(--teal)}
+.progress{height:8px;margin-bottom:1rem}
+.progress-bar{background:var(--teal);width:0;transition:width 1s}
+.tag{display:inline-block;background:#1f6f7815;color:var(--ink);border-radius:2rem;padding:.1rem .7rem;font-size:.8rem;margin:0 .2rem .3rem 0}
+.icon{font-size:2rem;color:var(--teal)}
+.form-control{border-radius:.7rem;padding:.7rem .9rem}
+
+@media(min-width:992px){
+ .sidebar{position:fixed;inset:0 auto 0 0;width:var(--side);overflow-y:auto}
+ main{margin-left:var(--side)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .sidebar{position:static;width:auto}
+ main{margin:0}
+ .navbar,.no-print,#contact form{display:none!important}
+ section{padding:1rem 0}
+ #home{min-height:0}
+ .box{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <img class="avatar" alt="Profile picture of Alex Morgan" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231f6f78'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%23f3f7f7'/%3E%3Cpath d='M16 100c0-48 68-48 68 0' fill='%23f3f7f7'/%3E%3C/svg%3E">
+  <div class="name">Nattanon Faenphimai</div>
+  <p class="role mb-2">Year 2 Information System Student</p>
+  <p class="small">I came I saw I conquered.</p>
+  <ul class="list-unstyled info my-4">
+    <li><i class="bi bi-envelope"></i><a href="mailto:nattanon.fa@rmuti.ac.th">nattanon.fa@rmuti.ac.th</a></li>
+    <li><i class="bi bi-telephone"></i><a href="tel:+0000000000">+0000000000</a></li>
+    <li><i class="bi bi-geo-alt"></i><span>Nakhon Ratchasima, Thailand</span></li>
+    <li><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn profile</a></li>
+    <li><i class="bi bi-github"></i><a href="https://github.com/" target="_blank" rel="noopener">GitHub profile</a></li>
+  </ul>
+  <button class="btn btn-gold w-100 no-print" onclick="window.print()"><i class="bi bi-download me-2"></i>Download CV</button>
+  <div class="social d-flex justify-content-center gap-2 mt-4 no-print">
+    <a href="https://x.com/" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+    <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+    <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    <a href="https://www.youtube.com/" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+  </div>
+</aside>
+
+<main>
+<nav class="navbar navbar-expand-xl sticky-top" aria-label="Sections">
+  <div class="container-fluid px-3 px-md-4 justify-content-end">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-center" id="menu">
+      <ul class="navbar-nav gap-1">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container-lg px-4 px-xl-5">
+<section id="home">
+  <div>
+    <h1>Software that is clear, quick and useful</h1>
+    <p class="lead my-4">Welcome to my portfolio. I have five years of experience turning complex problems into friendly web products, from database to interface.</p>
+    <div class="d-flex flex-wrap gap-3 no-print">
+      <a class="btn btn-teal" href="#projects">View projects</a>
+      <a class="btn btn-outline-secondary" href="#contact">Contact me</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p class="lead">I am a developer who enjoys working closely with designers and users. I care about readable code, sensible architecture and interfaces that work for everyone.</p>
+  <div class="row g-4 mt-1">
+    <div class="col-md-6"><div class="box"><h3>Career objective</h3><p class="mb-0">To join a product team where I can lead features end to end and grow into a technical lead role.</p></div></div>
+    <div class="col-md-6"><div class="box"><h3>What I value</h3><p class="mb-0">Accessibility, honest feedback, continuous learning and shipping small improvements often.</p></div></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="timeline">
+    <div class="item"><div class="box"><span class="date">2017 – 2021</span><h3>B.Sc. in Computer Science</h3><p class="mb-0">State University. GPA 3.7/4.0. Focus on software engineering and databases.</p></div></div>
+    <div class="item"><div class="box"><span class="date">2015 – 2017</span><h3>Higher secondary diploma, science</h3><p class="mb-0">Central High School. Graduated with distinction.</p></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="item"><div class="box"><span class="date">2023 – Present</span><h3>Full-Stack Developer, BrightWorks</h3>
+      <ul class="mb-0"><li>Build and maintain React and Node.js features for a booking platform.</li><li>Cut average page load time by 40% through caching and code splitting.</li><li>Mentor two junior developers.</li></ul></div></div>
+    <div class="item"><div class="box"><span class="date">2021 – 2023</span><h3>Junior Web Developer, Pixel Studio</h3>
+      <ul class="mb-0"><li>Delivered more than 20 responsive client websites.</li><li>Created a reusable component library that shortened setup time by 30%.</li></ul></div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="row g-4">
+    <div class="col-md-6"><div class="box"><h3 class="mb-3">Technical skills</h3><div data-skills="HTML and CSS:95,JavaScript:90,React:85,Node.js:80,SQL:75"></div></div></div>
+    <div class="col-md-6"><div class="box"><h3 class="mb-3">Soft skills</h3><div data-skills="Communication:90,Teamwork:92,Problem solving:88,Time management:82,Leadership:75"></div></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="row g-4">
+    <div class="col-md-6 col-xxl-4"><article class="box"><i class="bi bi-calendar-check icon"></i><h3>BookEasy</h3><p>Appointment scheduling with reminders and a staff dashboard.</p><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span></article></div>
+    <div class="col-md-6 col-xxl-4"><article class="box"><i class="bi bi-wallet2 icon"></i><h3>SpendWise</h3><p>Personal budget tracker with monthly charts and CSV export.</p><span class="tag">JavaScript</span><span class="tag">Bootstrap</span><span class="tag">Chart.js</span></article></div>
+    <div class="col-md-6 col-xxl-4"><article class="box"><i class="bi bi-cloud-sun icon"></i><h3>SkyCast</h3><p>Weather app with location search and offline support.</p><span class="tag">PWA</span><span class="tag">REST API</span></article></div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications and training</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="box"><i class="bi bi-award icon"></i><h3>Cloud fundamentals</h3><p class="mb-0">Sample Cloud Academy, 2025</p></div></div>
+    <div class="col-md-4"><div class="box"><i class="bi bi-patch-check icon"></i><h3>Web accessibility</h3><p class="mb-0">Sample Training Institute, 2024</p></div></div>
+    <div class="col-md-4"><div class="box"><i class="bi bi-mortarboard icon"></i><h3>Agile teamwork workshop</h3><p class="mb-0">Sample Learning Center, 2023</p></div></div>
+  </div>
+</section>
+
+<section id="contact" class="border-0">
+  <h2>Contact</h2>
+  <div class="row g-4">
+    <div class="col-md-5"><div class="box">
+      <h3>Let’s talk</h3><p>I’m open to full-time roles and freelance projects.</p>
+      <p><i class="bi bi-envelope me-2"></i><a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></p>
+      <p><i class="bi bi-telephone me-2"></i>+1 555 012 3456</p>
+      <p class="mb-0"><i class="bi bi-geo-alt me-2"></i>Your City, Country</p>
+    </div></div>
+    <div class="col-md-7">
+      <form id="form" class="box" novalidate>
+        <label class="form-label" for="name">Name</label>
+        <input class="form-control mb-3" id="name" required>
+        <label class="form-label" for="email">Email</label>
+        <input class="form-control mb-3" id="email" type="email" required>
+        <label class="form-label" for="message">Message</label>
+        <textarea class="form-control mb-3" id="message" rows="4" required></textarea>
+        <button class="btn btn-teal" type="submit">Open email draft</button>
+        <p id="status" class="small mt-2 mb-0" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+<footer class="text-center small py-4">© <span id="year"></span> Alex Morgan</footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Build progress bars from the data-skills attributes
+document.querySelectorAll('[data-skills]').forEach(box => {
+  box.innerHTML = box.dataset.skills.split(',').map(pair => {
+    const [name, value] = pair.split(':');
+    return `<div class="d-flex justify-content-between small"><span>${name}</span><span>${value}%</span></div>
+      <div class="progress" role="progressbar" aria-label="${name}" aria-valuenow="${value}" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" data-value="${value}"></div></div>`;
+  }).join('');
+});
+const bars = document.querySelectorAll('.progress-bar');
+const fill = () => bars.forEach(b => b.style.width = b.dataset.value + '%');
+new IntersectionObserver((entries, observer) => {
+  if (entries[0].isIntersecting) { fill(); observer.disconnect(); }
+}).observe(document.getElementById('skills'));
+addEventListener('beforeprint', fill);
+
+// Highlight the active navigation link
+const links = [...document.querySelectorAll('.navbar .nav-link')];
+const sections = links.map(a => document.querySelector(a.hash));
+function spy() {
+  let current = 0;
+  sections.forEach((s, i) => { if (s.getBoundingClientRect().top <= 120) current = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 5) current = sections.length - 1;
+  links.forEach((a, i) => a.classList.toggle('active', i === current));
+}
+addEventListener('scroll', spy, { passive: true });
+addEventListener('resize', spy);
+spy();
+
+// Close the mobile menu first, then scroll, so the position stays accurate
+const menu = document.getElementById('menu');
+links.forEach(link => link.addEventListener('click', e => {
+  if (!menu.classList.contains('show')) return;
+  e.preventDefault();
+  menu.addEventListener('hidden.bs.collapse', () => document.querySelector(link.hash).scrollIntoView(), { once: true });
+  bootstrap.Collapse.getOrCreateInstance(menu).hide();
+}));
+
+// Contact form: validate, then open the visitor's email app
+const form = document.getElementById('form');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  form.classList.add('was-validated');
+  if (!form.checkValidity()) return;
+  const value = id => document.getElementById(id).value.trim();
+  const subject = encodeURIComponent('Portfolio message from ' + value('name'));
+  const body = encodeURIComponent(value('message') + '\n\nReply to: ' + value('email'));
+  location.href = `mailto:alex.morgan@example.com?subject=${subject}&body=${body}`;
+  document.getElementById('status').textContent = 'Send the draft from your email app to finish.';
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
